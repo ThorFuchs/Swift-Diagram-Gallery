@@ -1,5 +1,9 @@
 # Swift Diagram Gallery
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.** The gallery now lives in
+> [Swift-Diagram-Engine, Apps/DiagramGallery](https://github.com/ThorFuchs/Swift-Diagram-Engine/tree/main/Apps/DiagramGallery).
+
 [![CI](https://github.com/ThorFuchs/Swift-Diagram-Gallery/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ThorFuchs/Swift-Diagram-Gallery/actions/workflows/ci.yml)
 [![Swift 6.4](https://img.shields.io/badge/Swift-6.4-orange.svg)](https://www.swift.org)
 [![Platforms](https://img.shields.io/badge/platforms-macOS%2027-lightgrey.svg)](#running-it)
